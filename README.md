@@ -132,6 +132,6 @@ GitHub](https://github.com/Shravanivasu2005/IBM-project--Indian-food-101-sweet-s
 
 ## Author
 
-**Shravani Poojary**
+**Shravani Vasu Poojary**
 
 **Project:** IBM Data Analysis -- Indian Food 101
