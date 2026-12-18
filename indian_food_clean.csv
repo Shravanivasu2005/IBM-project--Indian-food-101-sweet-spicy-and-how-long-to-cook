@@ -1,0 +1,256 @@
+name,ingredients,diet,prep_time,cook_time,flavor_profile,course,state,region,total_time
+Balu Shahi,"Maida flour, yogurt, oil, sugar",Vegetarian,45.0,25.0,Sweet,Dessert,West Bengal,East,70.0
+Boondi,"Gram flour, ghee, sugar",Vegetarian,80.0,30.0,Sweet,Dessert,Rajasthan,West,110.0
+Gajar Ka Halwa,"Carrots, milk, sugar, ghee, cashews, raisins",Vegetarian,15.0,60.0,Sweet,Dessert,Punjab,North,75.0
+Ghevar,"Flour, ghee, kewra, milk, clarified butter, sugar, almonds, pistachio, saffron, green cardamom",Vegetarian,15.0,30.0,Sweet,Dessert,Rajasthan,West,45.0
+Gulab Jamun,"Milk powder, plain flour, baking powder, ghee, milk, sugar, water, rose water",Vegetarian,15.0,40.0,Sweet,Dessert,West Bengal,East,55.0
+Imarti,"Sugar syrup, lentil flour",Vegetarian,10.0,50.0,Sweet,Dessert,West Bengal,East,60.0
+Jalebi,"Maida, corn flour, baking soda, vinegar, curd, water, turmeric, saffron, cardamom",Vegetarian,10.0,50.0,Sweet,Dessert,Uttar Pradesh,North,60.0
+Kaju Katli,"Cashews, ghee, cardamom, sugar",Vegetarian,10.0,20.0,Sweet,Dessert,Gujarat,West,30.0
+Kalakand,"Milk, cottage cheese, sugar",Vegetarian,20.0,30.0,Sweet,Dessert,West Bengal,East,50.0
+Kheer,"Milk, rice, sugar, dried fruits",Vegetarian,10.0,40.0,Sweet,Dessert,Gujarat,West,50.0
+Laddu,"Gram flour, ghee, sugar",Vegetarian,10.0,40.0,Sweet,Dessert,Gujarat,West,50.0
+Lassi,"Yogurt, milk, nuts, sugar",Vegetarian,5.0,5.0,Sweet,Dessert,Punjab,North,10.0
+Nankhatai,"Refined flour, besan, ghee, powdered sugar, yoghurt, green cardamom",Vegetarian,20.0,30.0,Sweet,Dessert,Gujarat,West,50.0
+Petha,"Firm white pumpkin, sugar, kitchen lime, alum powder",Vegetarian,10.0,30.0,Sweet,Dessert,Uttar Pradesh,North,40.0
+Phirni,"Rice, sugar, nuts",Vegetarian,30.0,20.0,Sweet,Dessert,Odisha,East,50.0
+Rabri,"Condensed milk, sugar, spices, nuts",Vegetarian,10.0,45.0,Sweet,Dessert,Uttar Pradesh,North,55.0
+Sheera,"Semolina, ghee, nuts, milk",Vegetarian,10.0,25.0,Sweet,Dessert,Maharashtra,West,35.0
+Singori,"Khoa, coconut, molu leaf",Vegetarian,10.0,20.0,Sweet,Dessert,Uttarakhand,North,30.0
+Sohan Halwa,"Corn flour, ghee, dry fruits",Vegetarian,10.0,60.0,Sweet,Dessert,Uttar Pradesh,North,70.0
+Sohan Papdi,"Gram flour, ghee, sugar, milk, cardamom",Vegetarian,10.0,60.0,Sweet,Dessert,Maharashtra,West,70.0
+Chhena Jalebi,"Chhena, sugar, ghee",Vegetarian,10.0,50.0,Sweet,Dessert,Odisha,East,60.0
+Chhena Kheeri,"Chhena, sugar, milk",Vegetarian,10.0,60.0,Sweet,Dessert,Odisha,East,70.0
+Chhena Poda,"Sugar, chenna cheese",Vegetarian,10.0,45.0,Sweet,Dessert,Odisha,East,55.0
+Cham Cham,"Flour, cream, sugar, saffron, lemon juice, coconut flakes",Vegetarian,40.0,60.0,Sweet,Dessert,West Bengal,East,100.0
+Kheer Sagar,"Chenna, condensed milk, sugar, saffron, cardamom",Vegetarian,25.0,60.0,Sweet,Dessert,Odisha,East,85.0
+Ledikeni,"Chhena, sugar, ghee",Vegetarian,45.0,45.0,Sweet,Dessert,West Bengal,East,90.0
+Lyangcha,"Flour, fried milk power, sugar syrup",Vegetarian,20.0,30.0,Sweet,Dessert,Assam,North East,50.0
+Malapua,"Yoghurt, refined flour, ghee, fennel seeds",Vegetarian,10.0,120.0,Sweet,Dessert,Bihar,North,130.0
+Mihidana,"Besan flour, sugar, ghee",Vegetarian,15.0,30.0,Sweet,Dessert,West Bengal,East,45.0
+Misti Doi,"Milk, jaggery",Vegetarian,480.0,30.0,Sweet,Dessert,West Bengal,East,510.0
+Pantua,"Chhena, sugar, ghee, flour",Vegetarian,45.0,45.0,Sweet,Dessert,West Bengal,East,90.0
+Pithe,"Rice flour, wheat flour",Vegetarian,15.0,35.0,Sweet,Dessert,Assam,North East,50.0
+Rasabali,"Chenna, sweetened milk",Vegetarian,15.0,30.0,Sweet,Dessert,Odisha,East,45.0
+Ras Malai,"Chhena, reduced milk, pistachio",Vegetarian,180.0,60.0,Sweet,Dessert,West Bengal,East,240.0
+Rasgulla,"Chhena, sugar, cardamom",Vegetarian,10.0,90.0,Sweet,Dessert,West Bengal,East,100.0
+Sandesh,"Milk, sugar, saffron, cardamom",Vegetarian,30.0,20.0,Sweet,Dessert,West Bengal,East,50.0
+Adhirasam,"Rice flour, jaggery, ghee, vegetable oil, elachi",Vegetarian,10.0,50.0,Sweet,Dessert,West Bengal,East,60.0
+Ariselu,"Rice flour, jaggery, ghee",Vegetarian,15.0,75.0,Sweet,Dessert,Andhra Pradesh,South,90.0
+Bandar Laddu,"Besan, jaggery, cardamom powder, ghee, cashews and raisins, jaggery syrup, sugar",Vegetarian,5.0,35.0,Sweet,Dessert,Andhra Pradesh,South,40.0
+Chikki,"Peanuts, jaggery",Vegetarian,10.0,20.0,Sweet,Dessert,Maharashtra,West,30.0
+Dharwad Pedha,"Milk, Sugar, Dharwadi buffalo milk",Vegetarian,20.0,60.0,Sweet,Dessert,Karnataka,South,80.0
+Double Ka Meetha,"Loaf bread, milk",Vegetarian,20.0,30.0,Sweet,Dessert,Telangana,South,50.0
+Gavvalu,"Rice flour, sugar, salt, ghee, semolina",Vegetarian,10.0,30.0,Sweet,Dessert,Andhra Pradesh,South,40.0
+Kakinada Khaja,"Wheat flour, sugar",Vegetarian,10.0,30.0,Sweet,Dessert,Andhra Pradesh,South,40.0
+Kuzhi Paniyaram,"Black lentils, rice",Vegetarian,10.0,20.0,Sweet,Dessert,Kerala,South,30.0
+Mysore Pak,"Besan flour, semolina, mung bean, jaggery, coconut, skimmed milk powder, sugar, ghee",Vegetarian,5.0,20.0,Sweet,Dessert,Karnataka,South,25.0
+Obbattu Holige,"Maida flour, turmeric, coconut, chickpeas, jaggery, ghee, cardamom",Vegetarian,180.0,60.0,Sweet,Main Course,Karnataka,South,240.0
+Palathalikalu,"Rice flour, milk",Vegetarian,10.0,25.0,Sweet,Dessert,Andhra Pradesh,South,35.0
+Poornalu,"Chana dal, jaggery",Vegetarian,240.0,60.0,Sweet,Dessert,Andhra Pradesh,South,300.0
+Pongal,"Rice, jaggery, cashews, ghee",Vegetarian,5.0,20.0,Sweet,Dessert,Tamil Nadu,South,25.0
+Pootharekulu,"Rice flour, powdered sugar, ghee",Vegetarian,10.0,60.0,Sweet,Dessert,Andhra Pradesh,South,70.0
+Qubani Ka Meetha,"Apricots, sugar syrup",Vegetarian,10.0,20.0,Sweet,Dessert,Telangana,South,30.0
+Sheer Korma,"Vermicelli pudding, milk",Vegetarian,10.0,20.0,Sweet,Dessert,Telangana,South,30.0
+Unni Appam,"Rice flour, banana, jaggery, coconut",Vegetarian,10.0,20.0,Sweet,Dessert,Tamil Nadu,South,30.0
+Kajjikaya,"Rice flour, jaggery, coconut",Vegetarian,40.0,15.0,Sweet,Dessert,Andhra Pradesh,South,55.0
+Anarsa,"Rice flour, jaggery, khus-khus seeds",Vegetarian,10.0,50.0,Sweet,Dessert,Maharashtra,West,60.0
+Basundi,"Sugar, milk, nuts",Vegetarian,10.0,35.0,Sweet,Dessert,Gujarat,West,45.0
+Dhondas,"Cucumber, rava",Vegetarian,10.0,50.0,Sweet,Dessert,Maharashtra,West,60.0
+Doodhpak,"Milk, rice, sugar, dry fruits",Vegetarian,10.0,60.0,Sweet,Dessert,Gujarat,West,70.0
+Mahim Halwa,"Semolina, sugar",Vegetarian,10.0,25.0,Sweet,Dessert,Maharashtra,West,35.0
+Modak,"Rice flour, coconut, jaggery ",Vegetarian,10.0,15.0,Sweet,Dessert,Maharashtra,West,25.0
+Shankarpali,"Sugar, ghee, maida flour, semolina",Vegetarian,10.0,35.0,Sweet,Dessert,Maharashtra,West,45.0
+Shrikhand,"Curd, sugar, saffron, cardamom",Vegetarian,10.0,720.0,Sweet,Dessert,Maharashtra,West,730.0
+Sutar Feni,"Maida, sugar, ghee",Vegetarian,15.0,55.0,Sweet,Dessert,Maharashtra,West,70.0
+Maach Jhol,"Fish, potol, tomato, chillies, ginger, garlic",Non Vegetarian,10.0,40.0,Spicy,Main Course,Assam,North East,50.0
+Pork Bharta,"Boiled pork, onions, chillies, ginger and garlic",Non Vegetarian,10.0,30.0,Spicy,Main Course,Tripura,North East,40.0
+Chak Hao Kheer,"Rice, milk, sugar, cardamom",Vegetarian,240.0,45.0,Sweet,Dessert,Manipur,North East,285.0
+Galho,"Rice, axone, salt, water, chillies, pork",Non Vegetarian,5.0,15.0,Spicy,Main Course,Nagaland,North East,20.0
+Aloo Gobi,"Cauliflower, potato, garam masala, turmeric, curry leaves",Vegetarian,10.0,20.0,Spicy,Main Course,Punjab,North,30.0
+Aloo Tikki,"Rice flour, potato, bread crumbs, garam masala, salt",Vegetarian,5.0,20.0,Spicy,Main Course,Punjab,North,25.0
+Aloo Matar,"Potato, peas, chillies, ginger, garam masala, garlic",Vegetarian,5.0,40.0,Spicy,Main Course,Punjab,North,45.0
+Aloo Methi,"Potato, fenugreek leaves, chillies, salt, oil",Vegetarian,10.0,40.0,Bitter,Main Course,Punjab,North,50.0
+Aloo Shimla Mirch,"Potato, shimla mirch, garam masala, amchur powder, salt",Vegetarian,10.0,40.0,Spicy,Main Course,Punjab,North,50.0
+Bhatura,"Chole, rava, yogurt, plain flour, baking soda",Vegetarian,20.0,20.0,Spicy,Main Course,Punjab,North,40.0
+Bhindi Masala,"Ladies finger, garam masala, kasuri methi, tomatoes, chili powder",Vegetarian,20.0,30.0,Spicy,Main Course,Punjab,North,50.0
+Biryani,"Chicken thighs, basmati rice, star anise, sweet, green chillies",Non Vegetarian,30.0,120.0,Spicy,Main Course,Telangana,South,150.0
+Butter Chicken,"Chicken, greek yogurt, cream, garam masala powder, cashew nuts, butter",Non Vegetarian,10.0,35.0,Spicy,Main Course,Nct Of Delhi,North,45.0
+Chana Masala,"Chickpeas, tomato paste, garam masala, ginger, red onion, avocado oil",Vegetarian,20.0,30.0,Spicy,Main Course,Punjab,North,50.0
+Chapati,"Whole wheat flour, olive oil, hot water, all purpose flour",Vegetarian,10.0,10.0,Spicy,Main Course,Maharashtra,West,20.0
+Chicken Razala,"Chicken, dahi, sesame seeds, garam masala powder, cashew nuts, saffron",Non Vegetarian,10.0,35.0,Spicy,Main Course,West Bengal,East,45.0
+Chicken Tikka Masala,"Naan bread, tomato sauce, skinless chicken breasts, heavy cream, garam masala",Non Vegetarian,10.0,50.0,Spicy,Main Course,Punjab,North,60.0
+Chicken Tikka,"Chicken, whole wheat bread, rice flour, garam masala powder, whole egg",Non Vegetarian,120.0,45.0,Spicy,Starter,Punjab,North,165.0
+Chole Bhature,"Chole, bhatura, garam masala, bay leaf, cinnamon stick",Vegetarian,20.0,30.0,Spicy,Main Course,Punjab,North,50.0
+Daal Baati Churma,"Moong dal, masoor dal, chana dal, wheat flour, almond",Vegetarian,10.0,90.0,Spicy,Main Course,Rajasthan,West,100.0
+Daal Puri,"Moong dal, garam masala powder, garlic, green chilli, all purpose flour",Vegetarian,30.0,30.0,Spicy,Main Course,West Bengal,East,60.0
+Dal Makhani,"Red kidney beans, urad dal, cream, garam masala, chili powder",Vegetarian,10.0,60.0,Sweet,Main Course,Punjab,North,70.0
+Dal Tadka,"Pigeon peas, garam masala, ginger, red onion, kasuri methi",Vegetarian,10.0,30.0,Spicy,Main Course,Punjab,North,40.0
+Dum Aloo,"Baby potatoes, garam masala, cashew nuts, kasuri methi, tomatoes",Vegetarian,20.0,50.0,Spicy,Main Course,Jammu & Kashmir,North,70.0
+Poha,"Beaten rice flakes, potato, curry leaves, green chilies, lemon juice",Vegetarian,20.0,30.0,Spicy,Snack,Maharashtra,West,50.0
+Fara,"Chana dal, whole wheat flour, arhar dal, white urad dal, garam masala powder",Vegetarian,10.0,60.0,Spicy,Snack,Chhattisgarh,Central,70.0
+Kachori,"Moong dal, rava, garam masala, dough, fennel seeds",Vegetarian,30.0,60.0,Spicy,Snack,Uttar Pradesh,North,90.0
+Kadai Paneer,"Cottage cheese, bell peppers, gravy, garam masala, cashew nuts",Vegetarian,20.0,30.0,Spicy,Main Course,Punjab,North,50.0
+Kadhi Pakoda,"Besan, garam masala powder, gram flour, ginger, curry leaves",Vegetarian,10.0,60.0,Spicy,Main Course,Haryana,North,70.0
+Karela Bharta,"Bitter gourd, fennel, garam masala powder, chili powder, amchur powder",Vegetarian,20.0,50.0,Bitter,Main Course,Punjab,North,70.0
+Khichdi,"Moong dal, green peas, ginger, tomato, green chili",Vegetarian,40.0,20.0,Spicy,Main Course,Gujarat,West,60.0
+Kofta,"Paneer, potato, cream, corn flour, garam masala",Vegetarian,20.0,40.0,Spicy,Main Course,Uttar Pradesh,North,60.0
+Kulfi Falooda,"Rose syrup, falooda sev, mixed nuts, saffron, sugar",Vegetarian,45.0,25.0,Sweet,Dessert,Gujarat,West,70.0
+Lauki Ke Kofte,"Bottle gourd, garam masala powder, gram flour, ginger, chillies",Vegetarian,20.0,40.0,Spicy,Main Course,Uttar Pradesh,North,60.0
+Lauki Ki Subji,"Bottle gourd, coconut oil, garam masala, ginger, green chillies",Vegetarian,10.0,20.0,Spicy,Main Course,Gujarat,West,30.0
+Litti Chokha,"Wheat flour, roasted gram flour, tomato, nigella seeds, chilli",Vegetarian,45.0,60.0,Spicy,Main Course,Bihar,North,105.0
+Makki Di Roti Sarson Da Saag,"Palak, makki atta, mustard green, garam masala, ginger",Vegetarian,25.0,30.0,Spicy,Main Course,Punjab,North,55.0
+Misi Roti,"Whole wheat flour, chickpea flour, green chilies",Vegetarian,30.0,30.0,Spicy,Main Course,Punjab,North,60.0
+Mushroom Do Pyaza,"Mushroom, malai, garam masala, ginger, capsicum",Vegetarian,10.0,30.0,Spicy,Main Course,Punjab,North,40.0
+Mushroom Matar,"Canned coconut milk, frozen green peas, wild mushrooms, garam masala, tomatoes",Vegetarian,10.0,30.0,Spicy,Main Course,Punjab,North,40.0
+Naan,"Whole wheat flour, honey, butter, garlic",Vegetarian,60.0,30.0,Spicy,Main Course,Punjab,North,90.0
+Navrattan Korma,"Green beans, potatoes, khus khus, low fat, garam masala powder",Vegetarian,25.0,40.0,Spicy,Main Course,Uttar Pradesh,North,65.0
+Palak Paneer,"Cottage cheese, palak, cream, garam masala, butter",Vegetarian,20.0,40.0,Spicy,Main Course,Punjab,North,60.0
+Paneer Butter Masala,"Paneer, whipping cream, garam masala, cashew nuts, butter",Vegetarian,20.0,40.0,Spicy,Main Course,Punjab,North,60.0
+Paneer Tikka Masala,"Paneer, greek yogurt, tandoori masala, cream, bell pepper",Vegetarian,20.0,40.0,Spicy,Main Course,Punjab,North,60.0
+Pani Puri,"Kala chana, mashed potato, boondi, sev, lemon",Vegetarian,15.0,2.0,Spicy,Snack,Gujarat,West,17.0
+Panjeeri,"Whole wheat flour, musk melon seeds, poppy seeds, edible gum, semolina",Vegetarian,10.0,25.0,Sweet,Dessert,Uttar Pradesh,West,35.0
+Papad,"Urad dal, sev, lemon juice, chopped tomatoes",Vegetarian,5.0,5.0,Spicy,Snack,Gujarat,West,10.0
+Paratha,"Wheat flour, butter, potato, coriander",Vegetarian,15.0,45.0,Spicy,Main Course,Punjab,North,60.0
+Pattor,"Arbi ke patte, sesame seeds, gur, bengal gram flour, imli",Vegetarian,10.0,30.0,Spicy,Main Course,Rajasthan,West,40.0
+Pindi Chana,"Fennel, tea bags, tomato, kasuri methi, cinnamon",Vegetarian,500.0,120.0,Spicy,Main Course,Punjab,North,620.0
+Rajma Chaval,"Red kidney beans, garam masala powder, ginger, tomato, mustard oil",Vegetarian,15.0,90.0,Spicy,Main Course,Gujarat,North,105.0
+Rongi,"Garam masala powder, tomato, kasuri methi, cinnamon, mustard oil",Vegetarian,10.0,30.0,Spicy,Main Course,Punjab,North,40.0
+Samosa,"Potatoes, green peas, garam masala, ginger, dough",Vegetarian,30.0,30.0,Spicy,Snack,Gujarat,West,60.0
+Sattu Ki Roti,"Sattu, atta, dough, filling, mustard oil",Vegetarian,10.0,20.0,Spicy,Main Course,Bihar,North,30.0
+Shahi Paneer,"Cottage cheese, malai, garam masala, ginger, tomato",Vegetarian,20.0,40.0,Spicy,Main Course,Punjab,North,60.0
+Shahi Tukra,"Rose water, milk, white bread slices, saffron, almonds",Vegetarian,10.0,30.0,Sweet,Dessert,Telangana,South,40.0
+Vegetable Jalfrezi,"Baby corn, french beans, garam masala, ginger, carrot",Vegetarian,10.0,30.0,Spicy,Main Course,Punjab,North,40.0
+Tandoori Chicken,"Greek yogurt, garam masala, kasuri methi, marinade, mustard oil",Non Vegetarian,240.0,30.0,Spicy,Main Course,Punjab,North,270.0
+Tandoori Fish Tikka,"Chickpea flour, biryani masala powder, yogurt, fish fillets, green bell pepper",Non Vegetarian,240.0,30.0,Spicy,Starter,Punjab,North,270.0
+Attu,"Whole wheat flour, arhar dal, ginger, kala jeera, green chilli",Vegetarian,150.0,25.0,Spicy,Snack,Andhra Pradesh,South,175.0
+Avial,"Raw banana, elephant foot yam, long beans, tindora, urad dal",Vegetarian,30.0,45.0,Spicy,Main Course,Kerala,South,75.0
+Bisi Bele Bath,"Split pigeon peas, chana dal, urad dal, green peas, french beans",Vegetarian,30.0,45.0,Spicy,Main Course,Karnataka,South,75.0
+Currivepillai Sadam,"Chana dal, urad dal, fresh coconut, sesame seeds, curry leaves",Vegetarian,10.0,20.0,Spicy,Main Course,Tamil Nadu,South,30.0
+Dosa,"Chana dal, urad dal, whole urad dal, blend rice, rock salt",Vegetarian,360.0,90.0,Spicy,Snack,Gujarat,South,450.0
+Idiappam,"Rice flour, hot water, grated coconut",Vegetarian,120.0,30.0,Spicy,Snack,Tamil Nadu,South,150.0
+Idli,"Split urad dal, urad dal, idli rice, thick poha, rock salt",Vegetarian,360.0,90.0,Spicy,Snack,Gujarat,South,450.0
+Kanji,"Carrot, yellow mustard, red chilli, black salt",Vegetarian,10.0,45.0,Spicy,Snack,Kerala,South,55.0
+Kaara Kozhambu,"Sesame oil, drumstick, tamarind paste, sambar powder, tomato",Vegetarian,10.0,30.0,Spicy,Main Course,Tamil Nadu,South,40.0
+Keerai Kootu,"Moong dal, chana dal, spinach, urad dal, coconut oil",Vegetarian,20.0,30.0,Spicy,Main Course,Tamil Nadu,South,50.0
+Keerai Masiyal,"Urad dal, curry leaves, sugar, mustard seeds, spinach",Vegetarian,10.0,30.0,Spicy,Main Course,Tamil Nadu,South,40.0
+Keerai Sadam,"Greens, tomato, mustard seeds, fenugreek seeds",Vegetarian,10.0,20.0,Spicy,Main Course,Tamil Nadu,South,30.0
+Keerai Poriyal,"Amaranth leaves, split urad dal, mustard seeds, grated coconut, red chili",Vegetarian,20.0,30.0,Spicy,Main Course,Tamil Nadu,South,50.0
+Beef Fry,"Beef, coconut, garam masala, curry leaves, green chilies, chili powder",Non Vegetarian,10.0,60.0,Spicy,Main Course,Kerala,South,70.0
+Kootu,"Chana dal, urad dal, potato, beans, peas",Vegetarian,10.0,15.0,Spicy,Main Course,Tamil Nadu,South,25.0
+Kos Kootu,"Moong dal, chana dal, cabbage, tamarind, curry leaves",Vegetarian,10.0,20.0,Spicy,Main Course,Tamil Nadu,South,30.0
+Koshambri,"Moong dal, cucumber, curry leaves, green chili, lemon juice",Vegetarian,10.0,20.0,Spicy,Main Course,Karnataka,South,30.0
+Kothamali Sadam,"Chana dal, urad dal, gooseberry, raw rice, curry leaves",Vegetarian,10.0,20.0,Spicy,Main Course,Tamil Nadu,South,30.0
+Kuzhakkattai,"Sesame oil, raw rice, jaggery, grated coconut",Vegetarian,10.0,90.0,Spicy,Main Course,Tamil Nadu,South,100.0
+Kuzhambu,"Pearl onions, urad dal, drumsticks, tomato, curry leaves",Vegetarian,5.0,30.0,Spicy,Main Course,Tamil Nadu,South,35.0
+Masala Dosa,"Chana dal, urad dal, potatoes, idli rice, thick poha",Vegetarian,360.0,90.0,Spicy,Snack,Gujarat,South,450.0
+Pachadi,"Coconut oil, cucumber, curd, curry leaves, mustard seeds",Vegetarian,10.0,25.0,Spicy,Main Course,Gujarat,South,35.0
+Paniyaram,"Yogurt, ginger, curry leaves, baking soda, green chilli",Vegetarian,10.0,20.0,Spicy,Main Course,Tamil Nadu,South,30.0
+Papadum,"Lentils, black pepper, vegetable oil",Vegetarian,5.0,5.0,Spicy,Snack,Kerala,South,10.0
+Paravannam,"Raw rice,  jaggery, milk",Vegetarian,10.0,30.0,Spicy,Main Course,Kerala,South,40.0
+Payasam,"Rice, cashew nuts, milk, raisins, sugar",Vegetarian,15.0,30.0,Sweet,Dessert,Gujarat,South,45.0
+Paruppu Sadam,"Arhar dal, sambar powder, tomato, curry leaves, fennel seeds",Vegetarian,10.0,20.0,Spicy,Main Course,Tamil Nadu,South,30.0
+Pesarattu,"Green moong beans, rice flour",Vegetarian,120.0,20.0,Spicy,Snack,Andhra Pradesh,South,140.0
+Poriyal,"Chana dal, urad dal, beans, coconut, mustard",Vegetarian,10.0,30.0,Spicy,Main Course,Tamil Nadu,South,40.0
+Puli Sadam,"Urad dal, lemon, tamarind, cooked rice, curry leaves",Vegetarian,10.0,20.0,Spicy,Main Course,Tamil Nadu,South,30.0
+Rasam,"Tomato, curry leaves, garlic, mustard seeds, hot water",Vegetarian,10.0,35.0,Spicy,Main Course,Gujarat,South,45.0
+Puttu,"Brown rice flour, sugar, grated coconut",Vegetarian,495.0,40.0,Spicy,Main Course,Kerala,South,535.0
+Sambar,"Pigeon peas, eggplant, drumsticks, sambar powder, tamarind",Vegetarian,20.0,45.0,Spicy,Main Course,Gujarat,South,65.0
+Sandige,"Thin rice flakes, black sesame seeds, curry leaves",Vegetarian,120.0,60.0,Spicy,Main Course,Karnataka,South,180.0
+Sevai,"Sevai, parboiled rice, steamer",Vegetarian,120.0,30.0,Spicy,Main Course,Gujarat,South,150.0
+Thayir Sadam,"Urad dal, curd, sesame oil, ginger, curry leaves, mustard seeds",Vegetarian,10.0,20.0,Spicy,Main Course,Tamil Nadu,South,30.0
+Theeyal,"Coconut, whole red beans, masala, sesame oil, tamarind",Vegetarian,15.0,20.0,Spicy,Main Course,Kerala,South,35.0
+Uttapam,"Chana dal, urad dal, thick poha, tomato, butter",Vegetarian,10.0,20.0,Spicy,Snack,Gujarat,South,30.0
+Vada,"Urad dal, ginger, curry leaves, green chilies, black pepper",Vegetarian,15.0,20.0,Spicy,Snack,Gujarat,South,35.0
+Chicken Varuval,"Meat curry powder, chicken chunks, ginger, tomato, cinnamon",Non Vegetarian,10.0,35.0,Spicy,Main Course,Tamil Nadu,South,45.0
+Upma,"Chana dal, urad dal, ginger, curry leaves, sugar",Vegetarian,10.0,20.0,Spicy,Snack,Gujarat,West,30.0
+Amti,"Kala masala, arhar dal, curry leaves, mustard seeds, hot water",Vegetarian,10.0,45.0,Spicy,Main Course,Maharashtra,West,55.0
+Zunka,"Gram flour, mustard, garlic, turmeric, red chilli",Vegetarian,10.0,25.0,Spicy,Main Course,Maharashtra,West,35.0
+Kolim Jawla,"Baingan, fish, coconut oil, fresh coconut, ginger",Non Vegetarian,10.0,30.0,Spicy,Main Course,Maharashtra,West,40.0
+Saath,"Urad dal, potatoes, wheat flour, sooji",Vegetarian,20.0,40.0,Spicy,Main Course,Gujarat,West,60.0
+Bajri No Rotlo,"Wheat flour, pearl millet flour, hot water",Vegetarian,10.0,10.0,Spicy,Main Course,Gujarat,West,20.0
+Coconut Vadi,"Condensed milk, mawa, desiccated coconut, almonds, cashews",Vegetarian,20.0,30.0,Sweet,Dessert,Maharashtra,West,50.0
+Bhakri,"Jowar flour, sesame seeds",Vegetarian,20.0,25.0,Spicy,Main Course,Maharashtra,West,45.0
+Bombil Fry,"Bombay duck, malvani masala, rice flour, bombay rava, green chilies",Non Vegetarian,10.0,30.0,Spicy,Main Course,Maharashtra,West,40.0
+Chakali,"Rice flour, sesame, plain flour, turmeric, red chilli",Vegetarian,10.0,40.0,Spicy,Snack,Maharashtra,West,50.0
+Chevdo,"Citric acid, fry, raisins, sugar, chana daal",Vegetarian,20.0,30.0,Spicy,Snack,Gujarat,West,50.0
+Chorafali,"Urad dal, bengal gram flour, dried mango, baking soda, black salt",Vegetarian,5.0,15.0,Spicy,Snack,Gujarat,West,20.0
+Copra Paak,"Condensed milk, nestle cream, coconut ice, red food coloring, desiccated coconut",Vegetarian,20.0,30.0,Spicy,Main Course,Gujarat,West,50.0
+Daal Dhokli,"Whole wheat flour, dal, kokum, gur, bengal gram flour",Vegetarian,20.0,30.0,Spicy,Main Course,Gujarat,West,50.0
+Kutchi Dabeli,"Pav, aloo, peanut, pomegranate, star anise",Vegetarian,30.0,10.0,Spicy,Snack,Gujarat,West,40.0
+Dahi Vada,"Urad dal, bhuna chana, garam masala, dates, tamarind",Vegetarian,30.0,30.0,Spicy,Snack,Maharashtra,West,60.0
+Dalithoy,"Arhar dal, coconut oil, curry leaves, mustard seeds, red chilli",Vegetarian,5.0,20.0,Spicy,Main Course,Maharashtra,West,25.0
+Dhokla,"Rava, coconut, gram flour, mustard, sesame",Vegetarian,10.0,20.0,Spicy,Snack,Gujarat,West,30.0
+Dudhi Halwa,"Bottle gourd, green, raisins, sugar, clarified butter",Vegetarian,15.0,30.0,Sweet,Dessert,Gujarat,West,45.0
+Gatta Curry,"Yogurt, besan, sauce, garam masala powder, gram flour",Vegetarian,10.0,20.0,Spicy,Main Course,Rajasthan,West,30.0
+Gud Papdi,"Wheat flour, jaggery, clarified butter, sliced almonds",Vegetarian,10.0,20.0,Sweet,Dessert,Gujarat,West,30.0
+Ghooghra,"Dry fruits, semolina, all purpose flour",Vegetarian,10.0,30.0,Spicy,Snack,Gujarat,West,40.0
+Handwo,"Bottle gourd, chana dal, cabbage, urad dal, toor dal",Vegetarian,20.0,30.0,Spicy,Snack,Gujarat,West,50.0
+Halvasan,"Whole wheat rava, chia seed, lemon, edible gum, litre milk",Vegetarian,10.0,30.0,Sweet,Dessert,Gujarat,West,40.0
+Jeera Aloo,"Green chilies, lemon juice, chili powder, boiled potatoes",Vegetarian,10.0,30.0,Spicy,Main Course,Gujarat,West,40.0
+Kansar,"Wheat flour, cashews, rapeseed oil",Vegetarian,10.0,40.0,Spicy,Main Course,Gujarat,West,50.0
+Keri No Ras,"Mango, sugar",Vegetarian,10.0,10.0,Sour,Main Course,Gujarat,West,20.0
+Khakhra,"Whole wheat flour, low fat, bengal gram flour",Vegetarian,20.0,40.0,Spicy,Snack,Gujarat,West,60.0
+Khandvi,"Green chili paste, white sesame seeds, gram flour, curry leaves, green chili",Vegetarian,20.0,45.0,Spicy,Snack,Gujarat,West,65.0
+Kombdi Vade,"Rice flour, urad dal, wheat flour, gram flour, turmeric",Vegetarian,10.0,25.0,Spicy,Snack,Maharashtra,West,35.0
+Laapsi,"Cinnamon, jaggery, clarified butter, dry roasted",Vegetarian,10.0,40.0,Spicy,Main Course,Madhya Pradesh,Central,50.0
+Koshimbir,"Cucumber, carrot, tomatoes, cilantro",Vegetarian,10.0,10.0,Spicy,Main Course,Maharashtra,West,20.0
+Methi Na Gota,"Rava, gram flour, lemon juice, turmeric, fenugreek leaves",Vegetarian,15.0,30.0,Bitter,Main Course,Gujarat,West,45.0
+Mohanthal,"Rose water, pistachio, badam, bengal gram flour, saffron",Vegetarian,5.0,45.0,Sweet,Dessert,Gujarat,West,50.0
+Muthiya,"Bottle gourd, whole wheat flour, rava, sesame seeds, bengal gram flour",Vegetarian,15.0,30.0,Bitter,Snack,Gujarat,West,45.0
+Patra,"Arbi ke patte, sesame seeds, gur, bengal gram flour, imli",Vegetarian,10.0,40.0,Spicy,Snack,Gujarat,West,50.0
+Pav Bhaji,"Pav bhaji masala, gobi, potatoes, green peas, dinner rolls",Vegetarian,20.0,40.0,Spicy,Main Course,Maharashtra,West,60.0
+Puri Bhaji,"Aloo, urad dal, mustard, ginger, curry leaves",Vegetarian,10.0,30.0,Spicy,Main Course,Maharashtra,West,40.0
+Sabudana Khichadi,"Raw peanuts, sabudana, lemon, avocado oil, curry leaves, green chili",Vegetarian,70.0,30.0,Spicy,Snack,Maharashtra,West,100.0
+Sev Khamani,"Khaman, pomegranate, sev, powdered sugar, garlic",Vegetarian,20.0,30.0,Spicy,Main Course,Gujarat,West,50.0
+Sev Tameta,"Sev, ginger, tomato, sugar",Vegetarian,20.0,30.0,Spicy,Main Course,Gujarat,West,50.0
+Namakpara,"Wheat flour, baking soda, all purpose flour, black pepper, sunflower oil",Vegetarian,10.0,35.0,Spicy,Snack,Gujarat,West,45.0
+Sukhdi,"Whole wheat flour, gur, clarified butter",Vegetarian,10.0,20.0,Sweet,Dessert,Maharashtra,West,30.0
+Surnoli,"Rice flakes, yogurt, raw rice, jaggery, grated coconut",Vegetarian,60.0,10.0,Spicy,Snack,Maharashtra,West,70.0
+Thalipeeth,"Whole wheat flour, rice flour, pearl millet flour, sorghum flour, sesame seeds",Vegetarian,25.0,30.0,Spicy,Main Course,Maharashtra,West,55.0
+Undhiyu,"Sweet potato, surti papdi, baby potatoes, valor papdi, green peas",Vegetarian,25.0,60.0,Spicy,Main Course,Gujarat,West,85.0
+Veg Kolhapuri,"Gobi, potato, beans, khus khus, coconut",Vegetarian,20.0,30.0,Spicy,Main Course,Maharashtra,West,50.0
+Vindaloo,"Chicken, coconut oil, wine vinegar, ginger, green, cinnamon",Non Vegetarian,10.0,40.0,Spicy,Main Course,Goa,West,50.0
+Lilva Kachori,"Green garlic chutney, fresh green peas, ginger, lemon juice, plain flour",Vegetarian,30.0,6.0,Spicy,Snack,Gujarat,West,36.0
+Mag Dhokli,"Moong beans, jaggery, red chillies, oil, salt",Vegetarian,10.0,30.0,Spicy,Snack,Gujarat,West,40.0
+Khichu,"Rice flour, sesame seeds, baking soda, peanut oil",Vegetarian,5.0,10.0,Spicy,Snack,Gujarat,West,15.0
+Thepla,"Chickpea flour, methi leaves, jowar flour, wheat flour",Vegetarian,15.0,30.0,Spicy,Snack,Gujarat,West,45.0
+Farsi Puri,"Semolina, clarified butter, oil, white flour, black pepper",Vegetarian,10.0,30.0,Spicy,Snack,Gujarat,West,40.0
+Khaman,"Yogurt, fresh coconut, sesame seeds, semolina, gram flour",Vegetarian,10.0,20.0,Spicy,Snack,Gujarat,West,30.0
+Turiya Patra Vatana Sabji,"Ridge gourd, baking soda, sugar, grated coconut, peas",Vegetarian,35.0,40.0,Spicy,Main Course,Gujarat,West,75.0
+Churma Ladoo,"Whole wheat flour, khus khus, sesame seeds, dry coconut, gur",Vegetarian,12.0,40.0,Sweet,Dessert,Rajasthan,West,52.0
+Cheera Doi,"Rice, mango, curd",Vegetarian,10.0,30.0,Sweet,Dessert,West Bengal,East,40.0
+Gheela Pitha,"Sticky rice, rice flour, jaggery, orange rind",Vegetarian,10.0,30.0,Sweet,Dessert,Assam,North East,40.0
+Khar,"Raw papaya, panch phoran masala, nigella seeds, mustard oil, fennel seeds",Vegetarian,10.0,20.0,Spicy,Main Course,Assam,North East,30.0
+Kumol Sawul,"Rice, eggs, carrot, beetroot",Non Vegetarian,10.0,30.0,Spicy,Main Course,Assam,North East,40.0
+Luchi,"Maida, vegetable oil",Vegetarian,20.0,30.0,Spicy,Main Course,West Bengal,East,50.0
+Alu Pitika,"Potatoes, mustard oil, fish, green chillies",Non Vegetarian,5.0,20.0,Spicy,Main Course,Assam,North East,25.0
+Masor Tenga,"Ridge gourd, fish, lemon, tomatoes, mustard oil",Non Vegetarian,15.0,25.0,Spicy,Main Course,Assam,North East,40.0
+Bengena Pitika,"Brinjal, onions, salt, sesame seeds, coriander",Vegetarian,10.0,30.0,Spicy,Main Course,Assam,North East,40.0
+Bilahi Maas,"Potatoes, garam masala, tomatoes, mustard oil, bay leaf",Non Vegetarian,10.0,20.0,Spicy,Main Course,Assam,North East,30.0
+Black Rice,"Forbidden black rice, chicken, olive oil, slivered almonds, garlic powder",Non Vegetarian,10.0,30.0,Spicy,Main Course,Manipur,North East,40.0
+Bora Sawul,"Biryani masala, mixed vegetables, yellow moong daal, whole red, mustard seeds",Vegetarian,10.0,30.0,Spicy,Main Course,Assam,North East,40.0
+Brown Rice,"Brown rice, soy sauce, olive oil",Vegetarian,15.0,25.0,Spicy,Main Course,Gujarat,West,40.0
+Chingri Malai Curry,"Coconut milk, lobster, fresh green chilli, ginger, red onion",Non Vegetarian,10.0,40.0,Spicy,Main Course,West Bengal,East,50.0
+Goja,"Baking soda, clarified butter, oil, all purpose flour",Vegetarian,20.0,60.0,Sweet,Dessert,West Bengal,East,80.0
+Hando Guri,"Jaggery, raisins",Vegetarian,10.0,30.0,Sweet,Dessert,Assam,North East,40.0
+Haq Maas,"Lamb, garam masala powder, curd, turmeric, bay leaf",Non Vegetarian,20.0,40.0,Spicy,Main Course,Assam,North East,60.0
+Chingri Bhape,"Coconut, prawns, curd, mustard seed, green chili",Non Vegetarian,15.0,30.0,Spicy,Main Course,West Bengal,East,45.0
+Kabiraji,"Fish fillet, besan, lemon, mint, ginger",Non Vegetarian,10.0,30.0,Spicy,Main Course,West Bengal,East,40.0
+Khorisa,"Fermented bamboo shoot, potato, ginger, green, mustard oil",Vegetarian,10.0,30.0,Spicy,Main Course,Assam,North East,40.0
+Koldil Chicken,"Banana flower, chicken, green chili, mustard oil, lemon juice",Non Vegetarian,10.0,30.0,Spicy,Main Course,Assam,North East,40.0
+Konir Dom,"Aloo, tomatoes, mustard oil, bay leaf, cinnamon stick",Non Vegetarian,10.0,30.0,Spicy,Main Course,Assam,North East,40.0
+Koldil Duck,"Rice flour, mutton, banana, gram flour, olive oil, baking powder",Non Vegetarian,10.0,30.0,Spicy,Main Course,Assam,North East,40.0
+Masor Koni,"Fish roe, pumpkin flowers, mustard oil, turmeric, tomato",Non Vegetarian,10.0,30.0,Spicy,Main Course,Assam,North East,40.0
+Mishti Chholar Dal,"Chana dal, fresh coconut, ginger, cinnamon, raisins",Vegetarian,10.0,30.0,Sweet,Main Course,West Bengal,East,40.0
+Pakhala,"Curd, cooked rice, curry leaves, dry chilli",Vegetarian,10.0,30.0,Spicy,Main Course,Odisha,East,40.0
+Pani Pitha,"Tea leaves, white sesame seeds, dry coconut, soaked rice",Vegetarian,10.0,20.0,Spicy,Main Course,Assam,North East,30.0
+Payokh,"Basmati rice, rose water, sugar, clarified butter, cardamom pods",Vegetarian,10.0,30.0,Sweet,Dessert,Assam,North East,40.0
+Prawn Malai Curry,"Coconut milk, prawns, garlic, turmeric, sugar",Non Vegetarian,15.0,50.0,Spicy,Main Course,West Bengal,East,65.0
+Red Rice,"Red pepper, red onion, butter, watercress, olive oil",Vegetarian,10.0,30.0,Spicy,Main Course,Gujarat,West,40.0
+Shukto,"Green beans, bitter gourd, ridge gourd, banana, brinjal",Vegetarian,10.0,20.0,Spicy,Main Course,West Bengal,East,30.0
+Til Pitha,"Glutinous rice, black sesame seeds, gur",Vegetarian,5.0,30.0,Sweet,Dessert,Assam,North East,35.0
+Bebinca,"Coconut milk, egg yolks, clarified butter, all purpose flour",Vegetarian,20.0,60.0,Sweet,Dessert,Goa,West,80.0
+Shufta,"Cottage cheese, dry dates, dried rose petals, pistachio, badam",Vegetarian,10.0,30.0,Sweet,Dessert,Jammu & Kashmir,North,40.0
+Mawa Bati,"Milk powder, dry fruits, arrowroot powder, all purpose flour",Vegetarian,20.0,45.0,Sweet,Dessert,Madhya Pradesh,Central,65.0
+Pinaca,"Brown rice, fennel seeds, grated coconut, black pepper, ginger powder",Vegetarian,10.0,30.0,Sweet,Dessert,Goa,West,40.0

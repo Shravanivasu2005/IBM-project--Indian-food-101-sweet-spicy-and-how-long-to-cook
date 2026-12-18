@@ -1,0 +1,118 @@
+{
+  "total_dishes": 255,
+  "veg_count": 226,
+  "nonveg_count": 29,
+  "missing_summary": {
+    "name": 0,
+    "ingredients": 0,
+    "diet": 0,
+    "prep_time": 30,
+    "cook_time": 28,
+    "flavor_profile": 29,
+    "course": 0,
+    "state": 24,
+    "region": 14,
+    "total_time": 30
+  },
+  "time_stats": {
+    "prep_time": {
+      "count": 225.0,
+      "mean": 35.4,
+      "std": 76.2,
+      "min": 5.0,
+      "25%": 10.0,
+      "50%": 10.0,
+      "75%": 20.0,
+      "max": 500.0
+    },
+    "cook_time": {
+      "count": 227.0,
+      "mean": 38.9,
+      "std": 49.4,
+      "min": 2.0,
+      "25%": 20.0,
+      "50%": 30.0,
+      "75%": 45.0,
+      "max": 720.0
+    },
+    "total_time": {
+      "count": 225.0,
+      "mean": 74.1,
+      "std": 95.5,
+      "min": 10.0,
+      "25%": 35.0,
+      "50%": 50.0,
+      "75%": 65.0,
+      "max": 730.0
+    }
+  },
+  "region_counts": {
+    "West": 74,
+    "South": 59,
+    "North": 49,
+    "East": 31,
+    "North East": 25,
+    "Central": 3
+  },
+  "diet_distribution": {
+    "vegetarian": 226,
+    "non vegetarian": 29
+  },
+  "flavor_distribution": {
+    "spicy": 133,
+    "sweet": 88,
+    "bitter": 4,
+    "sour": 1
+  },
+  "course_distribution": {
+    "main course": 129,
+    "dessert": 85,
+    "snack": 39,
+    "starter": 2
+  },
+  "top_states": {
+    "Gujarat": 35,
+    "Punjab": 32,
+    "Maharashtra": 30,
+    "West Bengal": 24,
+    "Assam": 21,
+    "Tamil Nadu": 20,
+    "Andhra Pradesh": 10,
+    "Uttar Pradesh": 9,
+    "Kerala": 8,
+    "Odisha": 7
+  },
+  "avg_time_by_region": {
+    "South": 95.1,
+    "East": 84.4,
+    "North": 80.0,
+    "Central": 61.7,
+    "West": 58.5,
+    "North East": 57.3
+  },
+  "veg_pct_by_region": {
+    "Central": 100.0,
+    "West": 95.9,
+    "South": 94.9,
+    "North": 89.8,
+    "East": 83.9,
+    "North East": 48.0
+  },
+  "top_ingredients": {
+    "sugar": 48,
+    "ginger": 29,
+    "garam masala": 27,
+    "ghee": 25,
+    "curry leaves": 25,
+    "urad dal": 25,
+    "milk": 21,
+    "jaggery": 21,
+    "rice flour": 21,
+    "chana dal": 16,
+    "tomato": 16,
+    "gram flour": 13,
+    "garam masala powder": 13,
+    "coconut": 12,
+    "wheat flour": 12
+  }
+}
